@@ -1,6 +1,6 @@
 const API_BASE = "https://api.xiaoheihe.cn";
 const DATA_BASE = "https://data.xiaoheihe.cn";
-const HKEY_API = process.env.heybox_hkey_api || "https://hkey.qcciii.com/hkey";
+const HKEY_API = process.env.heybox_hkey_api || "https://heybox-meta-worker.yowiv08.workers.dev/hkey";
 
 const APP_UA =
   "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.118 Safari/537.36 ApiMaxJia/1.0";
